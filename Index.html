@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🐧 Mundo Linux</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #0b0c10, #1f2833);
+    color: #f5f5f5;
+    scroll-behavior: smooth;
+  }
+
+  header {
+    background: linear-gradient(135deg, #00ff99, #0077ff);
+    padding: 50px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  header h1 {
+    color: #fff;
+    font-size: 3em;
+    margin: 0;
+  }
+
+  header p {
+    color: #e0e0e0;
+    font-size: 1.3em;
+    margin-top: 10px;
+  }
+
+  header img {
+    position: absolute;
+    width: 130px;
+    right: 40px;
+    bottom: -5px;
+    animation: flotar 4s ease-in-out infinite;
+  }
+
+  @keyframes flotar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+  }
+
+  nav {
+    background-color: #15181f;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    color: #00ff99;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+
+  nav a:hover {
+    color: #ffffff;
+    transform: scale(1.1);
+  }
+
+  section {
+    padding: 50px 25px;
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  h2 {
+    color: #00ff99;
+    border-bottom: 2px solid #00ff99;
+    padding-bottom: 8px;
+    text-align: center;
+  }
+
+  .content {
+    text-align: center;
+    font-size: 1.1em;
+    color: #cccccc;
+    line-height: 1.8em;
+    margin-top: 20px;
+  }
+
+  .distros {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+  }
+
+  .card {
+    background-color: #20252d;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,255,153,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px rgba(0,255,153,0.5);
+  }
+
+  .card img {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 15px;
+  }
+
+  .btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    background: linear-gradient(135deg, #00ff99, #0077ff);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+
+  .btn:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #00cc7a, #005ad6);
+  }
+
+  footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #15181f;
+    color: #aaa;
+  }
+
+  footer a {
+    color: #00ff99;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  footer a:hover {
+    color: #fff;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🐧 Mundo Linux</h1>
+  <p>Explora las mejores distribuciones y descubre por qué Linux es el futuro del software libre.</p>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Tux.svg" alt="Pingüino Linux">
+</header>
+
+<nav>
+  <a href="#quees">¿Qué es Linux?</a>
+  <a href="#ventajas">Ventajas</a>
+  <a href="#usos">Usos</a>
+  <a href="#distros">Distribuciones</a>
+  <a href="https://www.linux.org/" target="_blank">Página oficial</a>
+</nav>
+
+<section id="quees">
+  <h2>¿Qué es Linux?</h2>
+  <div class="content">
+    Linux es un sistema operativo de código abierto basado en UNIX, creado por Linus Torvalds en 1991.  
+    Es usado por millones de personas en el mundo gracias a su estabilidad, seguridad y libertad.  
+    El núcleo del sistema (kernel) puede combinarse con diferentes entornos y herramientas, creando miles de versiones únicas llamadas <strong>distribuciones</strong>.
+  </div>
+</section>
+
+<section id="ventajas">
+  <h2>Ventajas de Linux</h2>
+  <div class="content">
+    <ul style="list-style:none; padding:0;">
+      <li>✅ Gratuito y de código abierto.</li>
+      <li>🔒 Seguro frente a virus y malware.</li>
+      <li>⚡ Ligero, rápido y estable.</li>
+      <li>🧩 Altamente personalizable.</li>
+      <li>🌎 Gran comunidad mundial.</li>
+      <li>💻 Ideal para servidores, desarrolladores y usuarios avanzados.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="usos">
+  <h2>¿Dónde se usa Linux?</h2>
+  <div class="content">
+    Linux está presente en servidores, supercomputadoras, automóviles, teléfonos Android, routers, televisores inteligentes y mucho más.  
+    Empresas como Google, Amazon, IBM y Meta utilizan Linux para sus servidores y servicios en la nube.
+  </div>
+</section>
+
+<section id="distros">
+  <h2>Distribuciones Populares</h2>
+  <div class="distros">
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Logo-ubuntu_cof-orange-hex.svg" alt="Ubuntu">
+      <h3>Ubuntu</h3>
+      <p>Fácil de usar, popular entre principiantes y muy estable.</p>
+      <a href="https://ubuntu.com/download" target="_blank" class="btn">Descargar</a>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Fedora_logo.svg" alt="Fedora">
+      <h3>Fedora</h3>
+      <p>Patrocinada por Red Hat, enfocada en tecnología de punta.</p>
+      <a href="https://getfedora.org/" target="_blank" class="btn">Descargar</a>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Debian-OpenLogo.svg" alt="Debian">
+      <h3>Debian</h3>
+      <p>Base de muchas distribuciones. Famosa por su estabilidad.</p>
+      <a href="https://www.debian.org/download" target="_blank" class="btn">Descargar</a>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREn2jqA0Zlf1hIagOYOebi2CRYm4vzKaLVLQ&s" alt="Arch Linux">
+      <h3>Arch Linux</h3>
+      <p>Minimalista y para usuarios avanzados que buscan control total.</p>
+      <a href="https://archlinux.org/download/" target="_blank" class="btn">Descargar</a>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQT6WoAQbHcZQtfKRPHvtunrfNlUHVuLIW3A&s" alt="Linux Mint">
+      <h3>Linux Mint</h3>
+      <p>Basado en Ubuntu, rápido, elegante y fácil de usar.</p>
+      <a href="https://linuxmint.com/download.php" target="_blank" class="btn">Descargar</a>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Kali-dragon-icon.svg" alt="Kali Linux">
+      <h3>Kali Linux</h3>
+      <p>Diseñado para ciberseguridad y pruebas de penetración.</p>
+      <a href="https://www.kali.org/get-kali/" target="_blank" class="btn">Descargar</a>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Manjaro-logo.svg" alt="Manjaro Linux">
+      <h3>Manjaro</h3>
+      <p>Basado en Arch, combina rendimiento y facilidad de uso.</p>
+      <a href="https://manjaro.org/download/" target="_blank" class="btn">Descargar</a>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-C11M7GP1qTHJq3nKxGe5D99FVfSOZ3PSFA&s" alt="openSUSE">
+      <h3>openSUSE</h3>
+      <p>Potente, estable y con herramientas profesionales.</p>
+      <a href="https://www.opensuse.org/" target="_blank" class="btn">Descargar</a>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi6btEDXAc6n-_C-3H4bJr5l6xOl9z2GtsBg&s" alt="Zorin OS">
+      <h3>Zorin OS</h3>
+      <p>Ideal para quienes migran de Windows. Diseño elegante.</p>
+      <a href="https://zorin.com/os/download/" target="_blank" class="btn">Descargar</a>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUvMsWgO3nARcrAlfDyr90-vFEaHXB7ZL6-w&s" alt="Pop!_OS">
+      <h3>Pop!_OS</h3>
+      <p>Optimizado para desarrolladores y gamers. Fluido y moderno.</p>
+      <a href="https://pop.system76.com/" target="_blank" class="btn">Descargar</a>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>Más información en <a href="https://www.linux.org/" target="_blank">Linux.org</a></p>
+  <p>© 2025 Mundo Linux </p>
+</footer>
+
+</body>
+</html>
